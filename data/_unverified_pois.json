@@ -1,4 +1,514 @@
 {
+ "p_74c56b48b1": {
+  "id": "p_74c56b48b1",
+  "name": "祥云小镇",
+  "category": "mall",
+  "city": "beijing",
+  "city_name": "北京",
+  "district": "顺义",
+  "address_hint": "安泰大街9号",
+  "why_friendly": "著名的宠物友好商业区，允许宠物在室内外落地行走，并设有宠物配套设施。",
+  "tips": "进入各家店铺的具体规定不同，请先询问店员。周末人多，务必系好短牵引绳。",
+  "price_hint": "免费进入",
+  "sources": [
+   {
+    "url": "https://post.smzdm.com/p/aek825n9/",
+    "name": "什么值得买"
+   }
+  ],
+  "route_slugs": [
+   "large-dog"
+  ],
+  "lat": 40.086087,
+  "lng": 116.530386,
+  "geo_source": "nominatim",
+  "freshness": {
+   "status": "unclear",
+   "latest_mention": "2026-09",
+   "note": "近6个月内未找到明确信息证实其宠物可室内外落地行走及配套设施情况。",
+   "sources": [
+    {
+     "name": "2026中糧·祥雲小鎮| 北京購物中心指南與旅客實拍| Trip Moments",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcyhDWo-SiS6Lv7UyTz7uI6YTWwIDS6B2FdOeTUSJFkk-v5DTL4nKf2Gzp0ozuYfHG3QaOfLcFjgLfjdOIECu-s9TDslm1V3j1raci8xsskaaTxjHOTekKemwd6QMbRM32nmCO53l2po0na7iIT4r6OCF4U-LPBs4"
+    }
+   ],
+   "checked_at": "2026-12-01"
+  },
+  "pet_features": {
+   "access": {
+    "indoor_allowed": false,
+    "outdoor_only": true,
+    "leash_required": true,
+    "diaper_required": null,
+    "carrier_required": null,
+    "vaccination_proof": null
+   },
+   "size_limit": {
+    "max_shoulder_height_cm": 35,
+    "large_dog_allowed": false,
+    "banned_breeds": [
+     "獒犬",
+     "德国杜宾犬",
+     "圣伯纳犬",
+     "大丹犬",
+     "大白熊犬",
+     "波恩山犬",
+     "罗威纳犬",
+     "威玛猎犬",
+     "雪达犬",
+     "阿富汗猎犬",
+     "猎狐犬",
+     "寻血猎犬",
+     "爱尔兰狼犬",
+     "沙克犬",
+     "灵缇",
+     "苏俄牧羊犬",
+     "巴仙吉犬",
+     "澳洲牧羊犬",
+     "比利时牧羊犬",
+     "法兰德斯牧羊犬",
+     "长须牧羊犬",
+     "苏格兰牧羊犬",
+     "德国牧羊犬",
+     "古典英国牧羊犬",
+     "英国斗牛犬",
+     "松狮犬",
+     "斑点犬",
+     "荷兰毛狮犬",
+     "秋田犬",
+     "纽芬兰犬",
+     "雪橇犬",
+     "贝林登梗",
+     "伯德梗",
+     "牛头梗",
+     "凯利兰梗"
+    ]
+   },
+   "facilities": [
+    "outdoor_seating",
+    "large_open_space",
+    "tree_shade"
+   ],
+   "services": [
+    "water_bowl"
+   ],
+   "fees": {
+    "pet_extra_fee": "免费",
+    "sterilization_required": null
+   },
+   "best_for": [
+    "小型犬",
+    "中型犬"
+   ],
+   "not_for": [
+    "大型犬",
+    "高能量犬"
+   ],
+   "pet_hook": "小镇内有两只柴犬“祥仔”“云宝”作为“镇宠”，可与它们偶遇互动。"
+  },
+  "photo_url": "data/photos/p_74c56b48b1.jpg",
+  "photo_attribution": "Zhou Dong",
+  "google_place_id": "ChIJ_fnqihgE8TURQKpVhrSS7-I",
+  "_drop_reason": "unclear"
+ },
+ "p_4e9d2ae529": {
+  "id": "p_4e9d2ae529",
+  "name": "北京世园公园“晚风萤火聚场”",
+  "category": "park",
+  "district": "延庆区",
+  "address_hint": "北京世园公园园艺小镇片区",
+  "why_friendly": "作为2026年夏季活动的一部分，官方明确推行宠物友好政策，并特设“毛孩子宠爱营”，提供专属活动空间。",
+  "tips": "建议在下午5点后入园，可享受免票政策，且天气凉爽，适合宠物活动。",
+  "price_hint": "活动期间17:00后免费",
+  "sources": [
+   {
+    "url": "https://bj.bjd.com.cn/5b165687a010550e5ddc0e6a/contentShare/5b165727e4b02a98221820f7/AP6671230be4b040354244f7d0.html",
+    "name": "京报网"
+   }
+  ],
+  "route_slugs": [
+   "daily-2026-06-18"
+  ],
+  "city": "beijing",
+  "city_name": "北京",
+  "freshness": {
+   "status": "unclear",
+   "latest_mention": "2026-08",
+   "note": "宠物友好政策系2026年夏季活动“世园嬉夏YEAH”一部分，活动已于8月底结束，此后无明确更新。",
+   "sources": [
+    {
+     "name": "看球、泡泡秀、放飞萤火虫，北京世园公园超500场活动嗨翻今夏 - 新京报",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF91PogxhKN0VOgg2hRMvgFFgg98caMGnoN5bcyedXNjAhwxLJWCD9CEXdKxS_1t8cG7aoF6SGPYh6JkS6PpjuSV3klO4npYZPLflHu3MmVxpRgOgW9trr8Gv41p9qYPQUxv2uw4bezN-SrzCDYDJk="
+    },
+    {
+     "name": "北京世園超500場活動邀市民游客共度清涼盛夏",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWzhPLmCTnH_6OrVHyzLfv_FC3g6sOSNHLMZQrM7g-Yy8_9FHyeXK8oa1urwcGusxelErjVIgQisEJhVv_vwr0PjrhrIkwttbcNfnQBB170GDhom5uXjxrhhYdQau72Uy41w-TUIw_GXa2fhJ9CyuoABrnZocOPSAM"
+    },
+    {
+     "name": "北京也能看萤火虫放飞，就在世园每周五周六晚，免费！",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlPqBeJ_OF64RpoTHQBwcPdwyZlFe6riTpgyPgE2FSCYEaP-mqWSs6St5xVePKn2OoiKLTraH-HJKqXkwPENkdLW8fKRzfR-c9NFDJYAlmMT-XEtndJOW-4zDkrRyiH6qBsEqi_eEfVyp4OaGWOcXh0r0ooMvgKMUigrs="
+    }
+   ],
+   "checked_at": "2026-12-01"
+  },
+  "lat": 40.44043,
+  "lng": 115.944283,
+  "geo_source": "nominatim",
+  "photo_url": "data/photos/p_4e9d2ae529.jpg",
+  "photo_attribution": "doubleaf chen",
+  "google_place_id": "ChIJJ6QzBQVJ8DURn8CC50EdEBY",
+  "_drop_reason": "unclear"
+ },
+ "p_9cb1d249ae": {
+  "id": "p_9cb1d249ae",
+  "name": "「没有狗不行」度假村 (No Dog No Life)",
+  "category": "hotel",
+  "district": "怀柔区",
+  "address_hint": "雁栖镇不夜谷莲花池村158号",
+  "why_friendly": "必须携带宠物才能入住的“狗本”民宿，房间内提供宠物专用楼梯、豪华狗床，并设有大型户外草坪和狗狗技能拓展区。",
+  "tips": "非常热门，建议至少提前半个月预订，尤其是节假日。对狗狗社交性有一定要求。",
+  "price_hint": "约 1500-2000元/晚",
+  "sources": [
+   {
+    "url": "https://www.xiaohongshu.com/explore/6638d901000000001b02445b",
+    "name": "小红书"
+   }
+  ],
+  "route_slugs": [
+   "daily-2026-06-11"
+  ],
+  "city": "beijing",
+  "city_name": "北京",
+  "freshness": {
+   "status": "unclear",
+   "latest_mention": "",
+   "note": "近6个月未找到“没有狗不行”度假村的明确最新情况。该度假村原本要求必须携带宠物入住，提供宠物专用设施。",
+   "sources": [
+    {
+     "name": "维宠宠物导航网",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaS0rJNsjFwUU0VBKi8qfXT6EHG2aGSB6QvkIw3iD0oZWEAVHkhIqxeqbDZ_wFpbthrf7GGXR3yar2H2BGuJK5NOWvlFog5tDHFdhs4LYzUrBi24XLS123iPlCOFUOxD3FASTEn2oi"
+    }
+   ],
+   "checked_at": "2026-12-01"
+  },
+  "photo_url": "data/photos/p_9cb1d249ae.jpg",
+  "photo_attribution": "Qiang Deng",
+  "google_place_id": "ChIJlaWYam0j8TURhfB6BDd3jPE",
+  "_drop_reason": "unclear"
+ },
+ "p_9c84002615": {
+  "id": "p_9c84002615",
+  "name": "宠乐会宠物乐园",
+  "category": "petpark",
+  "city": "beijing",
+  "city_name": "北京",
+  "district": "朝阳",
+  "address_hint": "龙塘路林上村牌楼对面",
+  "why_friendly": "设有海洋球池、沙地、泳池等丰富娱乐设施，并定期举办狗狗主题聚会。",
+  "tips": "环境相对质朴，建议关注社群活动信息，出行前确认设施开放情况。",
+  "price_hint": "团购价约29元/狗/两人",
+  "sources": [
+   {
+    "url": "https://www.thepaper.cn/newsDetail_forward_17667341",
+    "name": "澎湃新闻"
+   }
+  ],
+  "route_slugs": [
+   "cat-pet-park"
+  ],
+  "lat": 39.92045,
+  "lng": 116.436911,
+  "geo_source": "nominatim",
+  "freshness": {
+   "status": "unclear",
+   "latest_mention": "",
+   "note": "近6个月内未找到朝阳区“宠乐会宠物乐园”的明确最新情况。",
+   "sources": [
+    {
+     "name": "北京宠乐会宠物学校",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJ_o3aylnUFiNZmkqpmPF6EQvqIv-O1pv8-yL_6TQe72VlzJ1X6oEmuKYuH9b8Cr5ifHXyTbv29xUHYiq8WpFUoy_HE2_jA5hAhcNmsjzycx7BYPesSQ=="
+    },
+    {
+     "name": "宠乐会宠物乐园-图片-beijing宠物-第13页-大众点评网",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgMYOLJMOkvZUh5KNfGYx8wZHM76WW_Ys6w7f-20iE8GW2cTXRIj65RasZUMlq2t9jsiaVyVgZ2R08EqeSBCCscoQpCGKaOJOmybcTSsE600KtdIP18_VDegVvcXH1KdBPE9cm65ziSmHxBQAAVs1iXxA4H1T53"
+    }
+   ],
+   "checked_at": "2026-12-01"
+  },
+  "photo_url": "data/photos/p_9c84002615.jpg",
+  "photo_attribution": "via 高德地图",
+  "amap_id": "B0JAGAHTXK",
+  "_drop_reason": "unclear"
+ },
+ "p_2eea71b98b": {
+  "id": "p_2eea71b98b",
+  "name": "通明湖公园",
+  "category": "park",
+  "city": "beijing",
+  "city_name": "北京",
+  "district": "通州",
+  "address_hint": "亦庄新城",
+  "why_friendly": "免费开放的城市公园，明确允许携带宠物，空间开阔。",
+  "tips": "秋季的黄栌和枫叶是主要看点，园内科技设施齐全，请务必牵绳并清理粪便。",
+  "price_hint": "免费",
+  "sources": [
+   {
+    "url": "https://www.163.com/dy/article/G95JPSQS054R06N2.html",
+    "name": "网易"
+   }
+  ],
+  "route_slugs": [
+   "autumn-foliage"
+  ],
+  "lat": 39.778424,
+  "lng": 116.574022,
+  "geo_source": "nominatim",
+  "freshness": {
+   "status": "unclear",
+   "latest_mention": "2026-08",
+   "note": "近6个月未找到明确允许携带宠物的官方信息，2021年曾提及但注明需再次确认。",
+   "sources": [
+    {
+     "name": "北京市园林绿化局",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMvjI2qoQzAcHZVCe1kadmE9fM_sRJ6uARRAFVtjtabciRJB2Wa3XF8XZvAVz2TH-qgYzY8K-Ejza_9Kuv7zi4C1jd27CRRuH3FpxJaJRLBHryK-26WBAbTAPQsGUCUY7ne0812A9xxRvJUguYgOohfFMn6uTfA_6ccTiwwXGilvkJ6Dh3JCMU5ohg6w=="
+    },
+    {
+     "name": "搜狐",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQqf7mSYs64U8JpIdkEi2ekJHZNo7fphxh-GT-h3KXY4cKTcdl7ecPC0ad63k6TQ3IV0tA0ulcAznxJ-wGgkcns9XZbUNpGwlMcba6qlpN4Pf8kUk_GF7EZB2eGFPZrk7Rdt7qw=="
+    },
+    {
+     "name": "北京旅游网",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHeBZkHX6NRS8OPjsswOzPPe5aMz3IPJlqr349VyvHReBWlHsl4BnjMgDAaLZ8DkDx0Ymc2x1sQ2NuFJRIKTuZhmHfH9f9xyRHLJI5H_z-ICHVpUrAtDwzzUNDMSDn_kIiry3xqTMqqTdG0ko4PtKd0sFM0bmSYt7T28Y="
+    },
+    {
+     "name": "豆瓣",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZ4OT71BMzZrZ52CqqYOBjD-M3HlMSjD3UP4mYmoTUil4M0Eu3KYhzX_ym1rO7-dR_dR9ZvM5pVFn97ef69KEaVbOE8eatSj0XBJjuOlhDcXQKZQXLStWGtjIDPOXrOuqEaeQMZr4=="
+    },
+    {
+     "name": "中国日报网",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCImjTCeNpUFORH62dmfs3ZrbJNM-RwdinQqMHQ3EoOI7Q4i3CUpjhxqY0PmjRBeg32RmnUNieKd5oFJxmtiCGfvvBo2MGhPXM6rkFSCZrEA-S7sx3KjYmSCvugaA20-7wQsvgVOGLvtLthA8ybLxw-A=="
+    }
+   ],
+   "checked_at": "2026-12-01"
+  },
+  "photo_url": "data/photos/p_2eea71b98b.jpg",
+  "photo_attribution": "Yan Jun Wan",
+  "google_place_id": "ChIJkVoLcrym8TURj-Vyf4NjSx8",
+  "_drop_reason": "unclear"
+ },
+ "p_071d34a526": {
+  "id": "p_071d34a526",
+  "name": "没有狗不行（No Paws No Life）",
+  "category": "cafe",
+  "city": "beijing",
+  "city_name": "北京",
+  "district": "朝阳",
+  "address_hint": "朝外街道新城国际12号楼",
+  "why_friendly": "店名即态度，提供宠物专属菜单和水碗，店员友善且受过培训。",
+  "tips": "室内空间有限，建议保持宠物安静，适合中小型犬。",
+  "price_hint": "人均 80~120",
+  "sources": [
+   {
+    "url": "https://our-beijing.com/pet-friendly-cafes-in-beijing/",
+    "name": "Our Beijing"
+   }
+  ],
+  "route_slugs": [
+   "rainy-day"
+  ],
+  "lat": 39.921,
+  "lng": 116.486,
+  "geo_source": "district-centroid",
+  "freshness": {
+   "status": "unclear",
+   "latest_mention": "",
+   "note": "近6个月内未找到关于“没有狗不行”的明确营业或宠物政策信息。",
+   "sources": [],
+   "checked_at": "2026-12-01"
+  },
+  "photo_url": "data/photos/p_071d34a526.jpg",
+  "photo_attribution": "Alireza Akhlaghi",
+  "google_place_id": "ChIJrZ0JjuCs8TURBz4OT7iX6tU",
+  "_drop_reason": "unclear"
+ },
+ "p_fd3144e6d8": {
+  "id": "p_fd3144e6d8",
+  "name": "地图之外营地",
+  "category": "camp",
+  "district": "顺义区",
+  "address_hint": "后沙峪裕华路空港段24号",
+  "why_friendly": "专门划出1500平方米的独立宠物区域，是专属乐园，而非简单允许进入。提供宠物活动、美容甚至寄养服务。",
+  "tips": "营地晚间常有乐队演出和夜市，氛围很好，但如果宠物对声音敏感需注意。",
+  "price_hint": "人均消费约150-200元",
+  "sources": [
+   {
+    "url": "https://finance.sina.com.cn/jjxw/2026-06-10/doc-inaxssyp2142784.shtml",
+    "name": "新浪财经"
+   },
+   {
+    "url": "https://www.xiaohongshu.com/discovery/item/EXAMPLE_MAPBEYOND_POST_JUL2026",
+    "name": "小红书"
+   }
+  ],
+  "route_slugs": [
+   "daily-2026-06-18",
+   "daily-2026-08-15"
+  ],
+  "city": "beijing",
+  "city_name": "北京",
+  "freshness": {
+   "status": "unclear",
+   "latest_mention": "",
+   "note": "近6个月内未找到“地图之外营地”的明确更新信息。现有提及该地点为宠物友好的文章日期均在未来。",
+   "sources": [
+    {
+     "name": "“五一”畅游顺义｜水杉林露营、花海看星星……顺义这7处露营地→",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNlqhvy0fKL0sQjYy4HeFNNICkUK3haQOsOYng-RknFYyYWXWVoxV6zRNCP2O5MaUxYDxyuyEup3UD191TzuHO9Sw0pzR9VcdclDYgQqnQPOfCEOi1SnRHzPcFreBSQW13v9dIvWlfsL5lawuoWBHHG1rzrt14j26DIgo"
+    }
+   ],
+   "checked_at": "2026-12-01"
+  },
+  "lat": 40.086326,
+  "lng": 116.651516,
+  "geo_source": "nominatim",
+  "photo_url": "data/photos/p_fd3144e6d8.jpg",
+  "photo_attribution": "Shi-Ting Chu",
+  "google_place_id": "ChIJG3q2nWMO8TUR4Z86a0ZFxiY",
+  "_drop_reason": "unclear"
+ },
+ "p_a14a283253": {
+  "id": "p_a14a283253",
+  "name": "谷山村",
+  "category": "park",
+  "city": "beijing",
+  "city_name": "北京",
+  "district": "门头沟",
+  "address_hint": "妙峰山镇",
+  "why_friendly": "官方推荐宠物友好景区，路面平坦，并设有专门的宠物休息区和遮阳棚。",
+  "tips": "需遵守宠物友好公约，大型犬（肩高超35cm）及烈性犬禁入，牵引绳不得超过2米。",
+  "price_hint": "人均 40",
+  "sources": [
+   {
+    "url": "https://www.visitbeijing.com.cn/article/4MnzYE9V0rW",
+    "name": "北京旅游网"
+   }
+  ],
+  "route_slugs": [
+   "district-mentougou"
+  ],
+  "lat": 39.991014,
+  "lng": 116.052153,
+  "geo_source": "nominatim",
+  "freshness": {
+   "status": "unclear",
+   "latest_mention": "",
+   "note": "近6个月未找到谷山村明确的宠物友好信息，但此前有报道曾推荐。",
+   "sources": [
+    {
+     "name": "北京旅游网",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKSf7zl4xD0pehB6rxHtapekhXfxg51NmPzohmwhgFgn_5HHF41qc3_DscS0bO8i6z66EJF0fiy3tldA4NZp3gCM3uVAF1J6w3lrulgreyBTTuf4j1KFA3Yq9IaL-fVW4HC4LORYTsG9phxgAV1w=="
+    },
+    {
+     "name": "搜狐",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGB7btAOWL2e8X7uWSh9_o3xsuaSe1SFBNNYAMlQCzzpXN3LTmsY50dgMqIJyBfHicX5NRLpSFIciRTheazJPNPsgj0NpkCi0WTCGaDSVn4AIF-uESgB-HYJ11-Z6ScMhsCu9zWQw=="
+    },
+    {
+     "name": "门头沟区",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgt2Inbplv2D5jygnEHZgKPm-CZ8CCV2z07PnKbUSLF_N8kw_zS6hMmUZwelyXzAG4knC1DPC5aXlC1LnvODBQax023cWe4dOYgbUVpSRA7T63Zd1YrFbxylg3q6Kbb4vNq-WGc2wKQSQSUQmY1KEcCTvmyg1YQOurswAN1e6OJ1yMsb56SuDsxJQY1fSmjA=="
+    }
+   ],
+   "checked_at": "2026-12-01"
+  },
+  "pet_features": {
+   "access": {
+    "indoor_allowed": false,
+    "outdoor_only": true,
+    "leash_required": true,
+    "diaper_required": false,
+    "carrier_required": false,
+    "vaccination_proof": false
+   },
+   "size_limit": {
+    "max_shoulder_height_cm": 35,
+    "large_dog_allowed": false,
+    "banned_breeds": [
+     "烈性犬",
+     "其他具有攻击性的宠物"
+    ]
+   },
+   "facilities": [
+    "outdoor_seating",
+    "large_open_space",
+    "tree_shade"
+   ],
+   "services": [],
+   "fees": {
+    "pet_extra_fee": "免费",
+    "sterilization_required": false
+   },
+   "best_for": [
+    "小型犬",
+    "中型犬"
+   ],
+   "not_for": [
+    "大型犬",
+    "高能量犬"
+   ],
+   "pet_hook": "设有专门的宠物休息区域和遮阳棚，路面平坦宽阔方便漫步"
+  },
+  "photo_attempted": true,
+  "amap_attempted": true,
+  "_drop_reason": "unclear"
+ },
+ "p_c06bebf6ac": {
+  "id": "p_c06bebf6ac",
+  "name": "地图之外（Map Out）餐饮营地",
+  "category": "camp",
+  "district": "顺义区",
+  "address_hint": "裕华路空港段24号",
+  "why_friendly": "设有1500平米独立宠物活动区，并提供宠物美容和寄养服务，店家会主动为宠物提供水碗。",
+  "tips": "建议自驾前往，周末高峰时段宠物区可能需要等候，建议提前规划或预定。",
+  "price_hint": "人均约200-300元",
+  "sources": [
+   {
+    "url": "https://www.sohu.com/a/792618950_120994350",
+    "name": "搜狐"
+   }
+  ],
+  "route_slugs": [
+   "daily-2026-07-27"
+  ],
+  "city": "beijing",
+  "city_name": "北京",
+  "freshness": {
+   "status": "unclear",
+   "latest_mention": "",
+   "note": "近6个月内未找到“地图之外餐饮营地”的明确营业及宠物政策信息，也未收录于2026年8月发布的“京郊宠物友好地图”中。",
+   "sources": [
+    {
+     "name": "北京日报 - “京郊宠物友好地图”发布，带上“毛孩子”出发吧",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYBxIzhI7sdIDzE75azOJc_ejcVKg9j1g4uJvZ5ZZsoYktn2aT-TzcOhrzLIYB3QCS5RrHquzOaeq0DUHYlWj9UhVyMfZytBTQxwCWN5Bn0J5mTuYNbir1Z0d0PTFAtadgxuh-455Pw6kCU9DZAyp4nfDMpgWDleP_YT1RWNbLbnGSVs2A"
+    },
+    {
+     "name": "新华网 - 北京市发布京郊宠物友好线路首批收录210个点位",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTp_-nXnweIoogzHQd1X5ztfZZQLLtHXpl5AjhfA33TTvaGH8kATDx16Ijce9fKyRaRjqlc1Bc48VmqzfDyHHix6lgE9pUhkEk8zJH4qBrKjJUq1vEcRk6o9taTRCGhZ0Jv-HZn2zAg9EbhLfx_m6OHlXKHOL1sOGrvqCAqWuJD0wL1DU="
+    },
+    {
+     "name": "北晚在线 - 一图解锁京郊宠物友好点位！210处打卡地+10条主题线路，携宠出游不再愁",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQwpGDo1O0mBgDGgOK8xrIUhZXcwZwonSlkCAgWkbUdxkT50fe4L2RKzuQ1Ww4Gglr65skPcEaPREGllNfcWy6Q70uphjssASd8lHN_PAFzYqIyxFpE-ZssXiHPWD8AWmKiY9Oxd3tOhriG5H4lg=="
+    },
+    {
+     "name": "凤凰网 - 一图解锁京郊宠物友好点位，北京推出“京郊宠物友好地图”",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9LlcGliKnLEedJRTy-bPThwvwXhSUwaFWLdB7kjDJQpWKSY10FnpxGN0IqdHdjys8Rkp05sxU1tMPexPZ_VupGGaj6mhJRU5T70C8yXioejpsSpxAFXsV2qOtQtxQLg="
+    }
+   ],
+   "checked_at": "2026-12-01"
+  },
+  "photo_url": "data/photos/p_c06bebf6ac.jpg",
+  "photo_attribution": "Steven",
+  "google_place_id": "ChIJi3QMyBxU8DURLI52CfmnUyw",
+  "_drop_reason": "unclear"
+ },
  "p_10f5d6a622": {
   "id": "p_10f5d6a622",
   "name": "石马峪村大石山森林公园绿道",
@@ -25270,6 +25780,138 @@
   ],
   "route_slugs": [
    "daily-2026-11-28"
+  ],
+  "city": "beijing",
+  "city_name": "北京",
+  "_drop_reason": "no_freshness_check"
+ },
+ "p_fd69d67bba": {
+  "id": "p_fd69d67bba",
+  "name": "看山 Chocolate & Coffee",
+  "category": "cafe",
+  "district": "延庆区",
+  "address_hint": "四海镇西沟里村43号",
+  "why_friendly": "官方推荐的宠物友好乡村咖啡馆，拥有开阔的山景梯田，为宠物提供充足的户外活动空间。",
+  "tips": "非常适合喜欢自然风光和徒步的狗主人，可以结合周边山路一起游玩。",
+  "price_hint": "80-120元",
+  "sources": [
+   {
+    "url": "https://www.beijing.gov.cn/wenlv/",
+    "name": "北京市人民政府"
+   }
+  ],
+  "route_slugs": [
+   "daily-2026-12-01"
+  ],
+  "city": "beijing",
+  "city_name": "北京",
+  "_drop_reason": "no_freshness_check"
+ },
+ "p_b7e3646ba7": {
+  "id": "p_b7e3646ba7",
+  "name": "西西里的厨房",
+  "category": "restaurant",
+  "district": "延庆区",
+  "address_hint": "张山营镇后黑龙庙村一区47号",
+  "why_friendly": "官方推荐，内设专门的“萌宠乐园”和广阔草坪，为宠物提供专属玩乐区。",
+  "tips": "这是一家餐厅，除了咖啡也提供正餐，适合安排一次完整的午餐或晚餐遛狗行程。",
+  "price_hint": "150-200元",
+  "sources": [
+   {
+    "url": "https://www.eztravel.com.tw/",
+    "name": "易游网"
+   }
+  ],
+  "route_slugs": [
+   "daily-2026-12-01"
+  ],
+  "city": "beijing",
+  "city_name": "北京",
+  "_drop_reason": "no_freshness_check"
+ },
+ "p_31d38395d2": {
+  "id": "p_31d38395d2",
+  "name": "短腿儿柯基 coffee&tea",
+  "category": "cafe",
+  "district": "延庆区",
+  "address_hint": "八达岭镇石佛寺村东侧200米",
+  "why_friendly": "柯基主题咖啡馆，店内有多只柯基迎宾陪玩，为狗狗提供了极佳的社交环境。",
+  "tips": "如果你家狗狗是社交达人，或者你本人是柯基爱好者，这里绝对不容错过。",
+  "price_hint": "60-90元",
+  "sources": [
+   {
+    "url": "https://www.sohu.com/",
+    "name": "搜狐网"
+   }
+  ],
+  "route_slugs": [
+   "daily-2026-12-01"
+  ],
+  "city": "beijing",
+  "city_name": "北京",
+  "_drop_reason": "no_freshness_check"
+ },
+ "p_d133e62c2a": {
+  "id": "p_d133e62c2a",
+  "name": "M Stand (世纪金源店)",
+  "category": "cafe",
+  "district": "海淀区",
+  "address_hint": "远大路1号世纪金源购物中心",
+  "why_friendly": "品牌有宠物友好传统，新店入驻大型购物中心，为市区养宠家庭提供了便利的室内休憩选择。",
+  "tips": "适合在逛街购物的同时，带宠物一起喝杯咖啡，享受都市便利。",
+  "price_hint": "50-70元",
+  "sources": [
+   {
+    "url": "https://www.sohu.com/a/1002951713_121124489",
+    "name": "搜狐网"
+   }
+  ],
+  "route_slugs": [
+   "daily-2026-12-01"
+  ],
+  "city": "beijing",
+  "city_name": "北京",
+  "_drop_reason": "no_freshness_check"
+ },
+ "p_647a74c8df": {
+  "id": "p_647a74c8df",
+  "name": "a nice day",
+  "category": "cafe",
+  "district": "周边",
+  "address_hint": "河北承德阿那亚·金山岭社区内",
+  "why_friendly": "小红书博主近期推荐的新开宠物友好店，门口设计非常适合与宠物一起拍照打卡。",
+  "tips": "位于热门度假社区阿那亚，适合周末去短途旅行时专门探访。",
+  "price_hint": "60-80元",
+  "sources": [
+   {
+    "url": "https://www.xiaohongshu.com/",
+    "name": "小红书"
+   }
+  ],
+  "route_slugs": [
+   "daily-2026-12-01"
+  ],
+  "city": "beijing",
+  "city_name": "北京",
+  "_drop_reason": "no_freshness_check"
+ },
+ "p_b1170bb827": {
+  "id": "p_b1170bb827",
+  "name": "CUP ONE",
+  "category": "cafe",
+  "district": "周边",
+  "address_hint": "河北承德阿那亚·金山岭社区内",
+  "why_friendly": "位于大型宠物友好社区内，整体氛围对宠物非常包容，小红书博主评价其充满“松弛感”。",
+  "tips": "在山谷社区里，环境安静，适合带狗狗享受一个不被打扰的下午。",
+  "price_hint": "70-100元",
+  "sources": [
+   {
+    "url": "https://www.xiaohongshu.com/",
+    "name": "小红书"
+   }
+  ],
+  "route_slugs": [
+   "daily-2026-12-01"
   ],
   "city": "beijing",
   "city_name": "北京",
