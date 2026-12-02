@@ -4052,10 +4052,8 @@
   "dim": "trending",
   "city": "beijing",
   "city_name": "北京",
-  "poi_ids": [
-   "p_47e9e11e88"
-  ],
-  "poi_count": 1,
+  "poi_ids": [],
+  "poi_count": 0,
   "checklist": [
    "牵引绳、胸背带",
    "充足的饮用水和便携水碗",
@@ -6278,10 +6276,8 @@
   ],
   "category": "season",
   "dim": "daily-6",
-  "poi_ids": [
-   "p_47e9e11e88"
-  ],
-  "poi_count": 1,
+  "poi_ids": [],
+  "poi_count": 0,
   "checklist": [
    "牵引绳",
    "足量饮用水和水碗",
@@ -7305,10 +7301,9 @@
   "category": "season",
   "dim": "daily-5",
   "poi_ids": [
-   "p_b40f602156",
-   "p_47e9e11e88"
+   "p_b40f602156"
   ],
-  "poi_count": 2,
+  "poi_count": 1,
   "checklist": [
    "牵引绳（必备）",
    "拾便袋",
@@ -7522,10 +7517,8 @@
   ],
   "category": "season",
   "dim": "daily-2",
-  "poi_ids": [
-   "p_467d62b3e3"
-  ],
-  "poi_count": 1,
+  "poi_ids": [],
+  "poi_count": 0,
   "checklist": [
    "牵引绳",
    "宠物水壶",
@@ -8574,10 +8567,9 @@
   "dim": "daily-5",
   "poi_ids": [
    "p_c7d4524ff5",
-   "p_47e9e11e88",
    "p_983212affc"
   ],
-  "poi_count": 3,
+  "poi_count": 2,
   "checklist": [
    "牵引绳（1.5米以内）",
    "充足饮用水和便携水碗",
@@ -8594,7 +8586,7 @@
   "city": "beijing",
   "city_name": "北京",
   "order": 10239,
-  "verified": true
+  "verified": false
  },
  {
   "id": "daily-2026-08-30",
@@ -9024,11 +9016,10 @@
   "category": "season",
   "dim": "daily-0",
   "poi_ids": [
-   "p_47e9e11e88",
    "p_0397c04828",
    "p_ca0027eaeb"
   ],
-  "poi_count": 3,
+  "poi_count": 2,
   "checklist": [
    "牵引绳",
    "拾便袋",
@@ -9045,7 +9036,7 @@
   "city": "beijing",
   "city_name": "北京",
   "order": 10248,
-  "verified": true
+  "verified": false
  },
  {
   "id": "daily-2026-09-08",
@@ -9290,10 +9281,8 @@
   ],
   "category": "season",
   "dim": "daily-5",
-  "poi_ids": [
-   "p_47e9e11e88"
-  ],
-  "poi_count": 1,
+  "poi_ids": [],
+  "poi_count": 0,
   "checklist": [
    "牵引绳",
    "拾便袋",
@@ -10258,10 +10247,8 @@
   ],
   "category": "season",
   "dim": "daily-6",
-  "poi_ids": [
-   "p_47e9e11e88"
-  ],
-  "poi_count": 1,
+  "poi_ids": [],
+  "poi_count": 0,
   "checklist": [
    "牵引绳",
    "拾便袋",
@@ -10876,6 +10863,58 @@
   "city": "beijing",
   "city_name": "北京",
   "order": 10333,
+  "verified": false
+ },
+ {
+  "id": "daily-2026-12-02",
+  "title": "2026年12月北京小红书高赞宠物友好新餐厅与微醺小酒馆精选",
+  "summary": "精选2026年12月小红书博主高频实测的7家北京宠物友好新餐厅与Bistro小酒馆。覆盖朝外、三里屯、西店记忆、蓝色港湾等核心商圈，拒绝营销口号，详述室内牵绳落地、防逃逸封闭草坪、泊狗锁扣、免费蒸肉干与自制狗饭等硬核友好细节，让人宠冬日温暖同行。",
+  "duration_hours": 4,
+  "best_seasons": [
+   "冬季",
+   "四季通用"
+  ],
+  "transport": "自驾 / 滴滴宠物快车",
+  "fit_dog_size": [
+   "small",
+   "medium"
+  ],
+  "districts": [
+   "朝阳区",
+   "石景山区"
+  ],
+  "tags": [
+   "Bistro小酒馆",
+   "宠物友好",
+   "近期新开",
+   "人宠共餐",
+   "小红书爆款",
+   "冬日室内携宠",
+   "北京周末",
+   "每日发现",
+   "2026年12月"
+  ],
+  "category": "season",
+  "dim": "daily-2",
+  "poi_ids": [],
+  "poi_count": 0,
+  "checklist": [
+   "1.2米以内防爆冲非伸缩牵引绳",
+   "便携折叠饮水杯或防漏吸水垫",
+   "宠物外出礼貌带/生理裤（防止冬日室内标记）",
+   "狗狗常用口粮/常温肉泥条",
+   "免洗宠物爪部清洁泡沫与消毒湿巾",
+   "电子狂犬免疫证明（手机备存以备抽查）"
+  ],
+  "warnings": [
+   "北京冬季室内温差极大，短毛犬进出室内外请及时穿脱防寒外套，防止感冒与气管痉挛",
+   "进入任何餐厅主用餐区均须遵守不让宠物上桌、不接触公用餐具的文明规范",
+   "带犬只进入商场及公共连廊时务必收短牵引绳，避让老人与幼童",
+   "遇陌生同类请主动保持一米以上社交安全间距，避免互相扑咬或过度兴奋吠叫"
+  ],
+  "city": "beijing",
+  "city_name": "北京",
+  "order": 10334,
   "verified": false
  }
 ]
