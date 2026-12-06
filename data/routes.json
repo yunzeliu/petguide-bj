@@ -1739,10 +1739,8 @@
   "dim": "shunyi",
   "city": "beijing",
   "city_name": "北京",
-  "poi_ids": [
-   "p_c96492eaac"
-  ],
-  "poi_count": 1,
+  "poi_ids": [],
+  "poi_count": 0,
   "checklist": [
    "充足的饮用水和便携水碗",
    "牵引绳（必备）和胸背带",
@@ -4100,10 +4098,8 @@
   ],
   "category": "season",
   "dim": "daily-2",
-  "poi_ids": [
-   "p_62fc3c917e"
-  ],
-  "poi_count": 1,
+  "poi_ids": [],
+  "poi_count": 0,
   "checklist": [
    "牵引绳（硬性要求）",
    "宠物水碗和饮用水",
@@ -4155,10 +4151,9 @@
   "category": "season",
   "dim": "daily-3",
   "poi_ids": [
-   "p_ced9a8079c",
-   "p_c7a5b4bb9f"
+   "p_ced9a8079c"
   ],
-  "poi_count": 2,
+  "poi_count": 1,
   "checklist": [
    "牵引绳",
    "拾便袋",
@@ -4267,10 +4262,8 @@
   ],
   "category": "season",
   "dim": "daily-5",
-  "poi_ids": [
-   "p_0341ead3fe"
-  ],
-  "poi_count": 1,
+  "poi_ids": [],
+  "poi_count": 0,
   "checklist": [
    "牵引绳",
    "拾便袋",
@@ -4326,10 +4319,9 @@
   "category": "season",
   "dim": "daily-6",
   "poi_ids": [
-   "p_0341ead3fe",
    "p_df5ea334f5"
   ],
-  "poi_count": 2,
+  "poi_count": 1,
   "checklist": [
    "牵引绳（硬性要求）",
    "拾便袋",
@@ -4385,10 +4377,9 @@
   "dim": "daily-0",
   "poi_ids": [
    "p_bc27e76eda",
-   "p_0341ead3fe",
    "p_bb7bac6d1d"
   ],
-  "poi_count": 3,
+  "poi_count": 2,
   "checklist": [
    "携带牵引绳（长度建议2米以内）",
    "准备充足的饮用水和便携水碗",
@@ -4402,7 +4393,7 @@
   "city": "beijing",
   "city_name": "北京",
   "order": 10150,
-  "verified": true
+  "verified": false
  },
  {
   "id": "daily-2026-06-02",
@@ -6596,10 +6587,8 @@
   ],
   "category": "season",
   "dim": "daily-5",
-  "poi_ids": [
-   "p_1d79bd73be"
-  ],
-  "poi_count": 1,
+  "poi_ids": [],
+  "poi_count": 0,
   "checklist": [
    "牵引绳",
    "拾便袋",
@@ -7683,10 +7672,9 @@
   "category": "season",
   "dim": "daily-6",
   "poi_ids": [
-   "p_122e7fba6d",
-   "p_0341ead3fe"
+   "p_122e7fba6d"
   ],
-  "poi_count": 2,
+  "poi_count": 1,
   "checklist": [
    "牵引绳",
    "拾便袋",
@@ -10915,6 +10903,64 @@
   "city": "beijing",
   "city_name": "北京",
   "order": 10334,
+  "verified": false
+ },
+ {
+  "id": "daily-2026-12-05",
+  "title": "北京周末带狗好去处指南：近30天小红书博主精选合集",
+  "summary": "精选近30天小红书博主与文旅平台高频实测的6个北京携宠好去处，涵盖全封闭草坪狗咖、专业敏捷乐园、水岸草坪露营地与山野轻徒步路线。告别套路标语，复述双层闸门、分流跑道、送小狗水碗及温水冲脚台等真实友好细节。",
+  "duration_hours": 5,
+  "best_seasons": [
+   "春季",
+   "秋季",
+   "初冬"
+  ],
+  "transport": "自驾 / 携宠网约车",
+  "fit_dog_size": [
+   "small",
+   "medium",
+   "large"
+  ],
+  "districts": [
+   "朝阳区",
+   "石景山区",
+   "门头沟区",
+   "平谷区",
+   "延庆区",
+   "大兴区"
+  ],
+  "tags": [
+   "周末遛狗",
+   "每日发现",
+   "近期新开",
+   "免费狗公园",
+   "封闭草坪",
+   "2026年12月",
+   "人宠露营",
+   "宠物友好咖啡",
+   "带狗徒步"
+  ],
+  "category": "season",
+  "dim": "daily-5",
+  "poi_ids": [],
+  "poi_count": 0,
+  "checklist": [
+   "养犬登记证（狗证）或芯片疫苗接种电子凭证",
+   "2米以内标准非伸缩尼龙/皮质牵引绳",
+   "便携折叠宠物水碗与保温水壶",
+   "环保可降解拾便袋与宠物专用消毒湿巾",
+   "驱虫喷雾（针对山野蜱虫、跳蚤防护）",
+   "肉垫护理膏与紧急宠物外伤止血粉",
+   "高奖励性低敏冻干零食（用于现场脱敏与召回）"
+  ],
+  "warnings": [
+   "冬日草木枯黄，户外徒步离开主道草丛仍需警惕蜱虫附着，回家前务必翻看耳后、趾缝与腹股沟。",
+   "公共开放水域（如金海湖、凉水河岸边）水温较低，严禁让狗狗擅自跳入冷水中戏水以防失温及抽筋。",
+   "无论场地是否宠物友好，进入停车场、未圈闭步道与电梯轿厢时，必须保持紧握短牵引绳，避让老人与幼童。"
+  ],
+  "city": "beijing",
+  "city_name": "北京",
+  "order": 10337,
   "verified": false
  }
 ]
