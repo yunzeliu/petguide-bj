@@ -4205,10 +4205,8 @@
   ],
   "category": "season",
   "dim": "daily-4",
-  "poi_ids": [
-   "p_9ad89e1f31"
-  ],
-  "poi_count": 1,
+  "poi_ids": [],
+  "poi_count": 0,
   "checklist": [
    "牵引绳（硬性要求）",
    "拾便袋",
@@ -4760,10 +4758,9 @@
   "category": "season",
   "dim": "daily-0",
   "poi_ids": [
-   "p_bc27e76eda",
-   "p_6f552cc8ae"
+   "p_bc27e76eda"
   ],
-  "poi_count": 2,
+  "poi_count": 1,
   "checklist": [
    "牵引绳",
    "拾便袋",
@@ -7021,10 +7018,8 @@
   ],
   "category": "season",
   "dim": "daily-0",
-  "poi_ids": [
-   "p_6f552cc8ae"
-  ],
-  "poi_count": 1,
+  "poi_ids": [],
+  "poi_count": 0,
   "checklist": [
    "牵引绳（必备）",
    "充足饮用水和便携水碗",
@@ -8948,10 +8943,8 @@
   ],
   "category": "season",
   "dim": "daily-5",
-  "poi_ids": [
-   "p_6f552cc8ae"
-  ],
-  "poi_count": 1,
+  "poi_ids": [],
+  "poi_count": 0,
   "checklist": [
    "牵引绳（必备）",
    "充足饮用水及水碗",
@@ -9162,10 +9155,9 @@
   "category": "season",
   "dim": "daily-3",
   "poi_ids": [
-   "p_f7e08cdae3",
    "p_ec7c4e4843"
   ],
-  "poi_count": 2,
+  "poi_count": 1,
   "checklist": [
    "备足饮用水和便携水碗",
    "带好牵引绳和嘴套（备用）",
@@ -9379,10 +9371,8 @@
   ],
   "category": "season",
   "dim": "daily-0",
-  "poi_ids": [
-   "p_f7e08cdae3"
-  ],
-  "poi_count": 1,
+  "poi_ids": [],
+  "poi_count": 0,
   "checklist": [
    "牵引绳",
    "充足饮水",
@@ -9533,10 +9523,9 @@
   "poi_ids": [
    "p_3e09e8357f",
    "p_ec7c4e4843",
-   "p_f7e08cdae3",
    "p_0397c04828"
   ],
-  "poi_count": 4,
+  "poi_count": 3,
   "checklist": [
    "预订前电话与商家二次确认宠物政策细节",
    "携带最新疫苗本（电子版或复印件）",
@@ -9592,11 +9581,10 @@
   "dim": "daily-4",
   "poi_ids": [
    "p_06aa450e0a",
-   "p_f7e08cdae3",
    "p_0dca8ab7b4",
    "p_663ebedd2f"
   ],
-  "poi_count": 4,
+  "poi_count": 3,
   "checklist": [
    "牵引绳（必要）",
    "拾便袋（必要）",
@@ -9813,10 +9801,8 @@
   ],
   "category": "season",
   "dim": "daily-5",
-  "poi_ids": [
-   "p_6f552cc8ae"
-  ],
-  "poi_count": 1,
+  "poi_ids": [],
+  "poi_count": 0,
   "checklist": [
    "牵引绳（小于1.5米）",
    "充足饮用水和便携水碗",
@@ -10556,10 +10542,8 @@
   ],
   "category": "season",
   "dim": "daily-6",
-  "poi_ids": [
-   "p_6f552cc8ae"
-  ],
-  "poi_count": 1,
+  "poi_ids": [],
+  "poi_count": 0,
   "checklist": [
    "牵引绳",
    "拾便袋",
@@ -10719,10 +10703,8 @@
   ],
   "category": "season",
   "dim": "daily-3",
-  "poi_ids": [
-   "p_f7e08cdae3"
-  ],
-  "poi_count": 1,
+  "poi_ids": [],
+  "poi_count": 0,
   "checklist": [
    "牵引绳（即使在允许摘下的地方也要备用）",
    "足量饮用水和便携水碗",
@@ -11015,6 +10997,65 @@
   "city": "beijing",
   "city_name": "北京",
   "order": 10341,
+  "verified": false
+ },
+ {
+  "id": "daily-2026-12-17",
+  "title": "2026年12月北京宠物友好新晋民宿与乐园营地出行清单",
+  "summary": "精选2026年冬北京最新被小红书博主多人推荐的7处高分宠物友好去处。涵盖独立围栏私汤民宿、真草坪山野营地与厂房恒温乐园，拒绝虚标口号，均具备双重门禁、地暖防冻、专用宠物零食或设施，支持中大犬放绳撒欢。",
+  "duration_hours": 8,
+  "best_seasons": [
+   "冬季",
+   "四季皆宜"
+  ],
+  "transport": "自驾 / 携宠网约车（滴滴宠物出行 / 哈啰顺风车）",
+  "fit_dog_size": [
+   "small",
+   "medium",
+   "large"
+  ],
+  "districts": [
+   "密云区",
+   "平谷区",
+   "延庆区",
+   "怀柔区",
+   "昌平区",
+   "大兴区",
+   "门头沟区"
+  ],
+  "tags": [
+   "小红书推荐",
+   "冬日遛狗",
+   "宠物零食",
+   "封闭围栏",
+   "每日发现",
+   "2026年12月",
+   "真宠物友好",
+   "地暖私汤",
+   "近期新开"
+  ],
+  "category": "season",
+  "dim": "daily-3",
+  "poi_ids": [
+   "p_fdee7409a4"
+  ],
+  "poi_count": 1,
+  "checklist": [
+   "犬证及一年内狂犬疫苗芯片/纸质免疫证明（入园登记必查）",
+   "宠物爪部防冻润足膏与防滑雪地鞋套（延庆/密云山地积雪较硬）",
+   "折叠硅胶双联水碗与高热量冻干零食（冬季户外体能消耗快）",
+   "吸水快干毛巾及便携吹风机（户外踩雪或玩水后迅速擦干脚爪防趾间炎）",
+   "牵引绳（1.5米以内城市绳+5米慢闪公园长绳）与荧光安全夜行灯"
+  ],
+  "warnings": [
+   "冬季北方室外极冷，短毛犬或幼犬在户外活动超40分钟务必回室内地暖房复温，谨防感冒腹泻",
+   "私汤温泉严禁直接将整只狗狗浸泡在主人泡池内，避免引发皮肤过敏、烫伤或产生高额清洁赔偿纠纷",
+   "部分开放式草坪周边可能喷洒防冻剂或冬季草地枯黄防腐药物，请注意牵引，避免狗狗误舔啃食",
+   "前往怀柔、延庆山区的自驾车辆请务必换好冬季雪地胎，山间背阴盘山路常有暗冰"
+  ],
+  "city": "beijing",
+  "city_name": "北京",
+  "order": 10349,
   "verified": false
  }
 ]
